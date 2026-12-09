@@ -1,6 +1,4 @@
-# Restaurant Management System – Windows Desktop Application
-
-A beginner-friendly C# Windows Forms desktop application based on the original C++ Restaurant Management System.
+# Restaurant Management System (Windows Desktop Application)
 
 ## Requirements
 
@@ -58,6 +56,3 @@ The application stores its data in:
 
 The folder contains `menu.json` and `orders.json`. Data remains saved when the application is closed and reopened.
 
-## Note
-
-This is a Windows Forms application and must be run on Windows. The administrator credentials are hard-coded for this academic demonstration project and should be changed before real business use.
